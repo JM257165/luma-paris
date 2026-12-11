@@ -3,34 +3,35 @@
 <text x="64" y="28" font-size="16" font-weight="bold" fill="#374151">Calendriers uniques, cumul par jour</text>
 <line x1="64" y1="304.0" x2="616" y2="304.0" stroke="#e5e7eb"/>
 <text x="56" y="308.0" font-size="11" text-anchor="end" fill="#374151">0</text>
-<line x1="64" y1="179.0" x2="616" y2="179.0" stroke="#e5e7eb"/>
-<text x="56" y="183.0" font-size="11" text-anchor="end" fill="#374151">62</text>
+<line x1="64" y1="180.0" x2="616" y2="180.0" stroke="#e5e7eb"/>
+<text x="56" y="184.0" font-size="11" text-anchor="end" fill="#374151">63</text>
 <line x1="64" y1="56.0" x2="616" y2="56.0" stroke="#e5e7eb"/>
-<text x="56" y="60.0" font-size="11" text-anchor="end" fill="#374151">123</text>
-<polyline points="64.0,166.9 90.3,152.8 116.6,146.7 142.9,146.7 169.1,140.7 195.4,126.6 221.7,118.5 248.0,116.5 274.3,110.4 300.6,108.4 326.9,108.4 353.1,104.4 379.4,94.3 405.7,88.3 432.0,80.2 458.3,76.2 484.6,74.1 510.9,74.1 537.1,68.1 563.4,60.0 589.7,58.0 616.0,56.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-<circle cx="64.0" cy="166.9" r="3.5" fill="#2563eb"/>
-<circle cx="90.3" cy="152.8" r="3.5" fill="#2563eb"/>
-<circle cx="116.6" cy="146.7" r="3.5" fill="#2563eb"/>
-<circle cx="142.9" cy="146.7" r="3.5" fill="#2563eb"/>
-<circle cx="169.1" cy="140.7" r="3.5" fill="#2563eb"/>
-<circle cx="195.4" cy="126.6" r="3.5" fill="#2563eb"/>
-<circle cx="221.7" cy="118.5" r="3.5" fill="#2563eb"/>
-<circle cx="248.0" cy="116.5" r="3.5" fill="#2563eb"/>
-<circle cx="274.3" cy="110.4" r="3.5" fill="#2563eb"/>
-<circle cx="300.6" cy="108.4" r="3.5" fill="#2563eb"/>
-<circle cx="326.9" cy="108.4" r="3.5" fill="#2563eb"/>
-<circle cx="353.1" cy="104.4" r="3.5" fill="#2563eb"/>
-<circle cx="379.4" cy="94.3" r="3.5" fill="#2563eb"/>
-<circle cx="405.7" cy="88.3" r="3.5" fill="#2563eb"/>
-<circle cx="432.0" cy="80.2" r="3.5" fill="#2563eb"/>
-<circle cx="458.3" cy="76.2" r="3.5" fill="#2563eb"/>
-<circle cx="484.6" cy="74.1" r="3.5" fill="#2563eb"/>
-<circle cx="510.9" cy="74.1" r="3.5" fill="#2563eb"/>
-<circle cx="537.1" cy="68.1" r="3.5" fill="#2563eb"/>
-<circle cx="563.4" cy="60.0" r="3.5" fill="#2563eb"/>
-<circle cx="589.7" cy="58.0" r="3.5" fill="#2563eb"/>
+<text x="56" y="60.0" font-size="11" text-anchor="end" fill="#374151">126</text>
+<polyline points="64.0,170.2 89.1,156.4 114.2,150.5 139.3,150.5 164.4,144.6 189.5,130.8 214.5,122.9 239.6,121.0 264.7,115.0 289.8,113.1 314.9,113.1 340.0,109.1 365.1,99.3 390.2,93.4 415.3,85.5 440.4,81.6 465.5,79.6 490.5,79.6 515.6,73.7 540.7,65.8 565.8,63.9 590.9,61.9 616.0,56.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="64.0" cy="170.2" r="3.5" fill="#2563eb"/>
+<circle cx="89.1" cy="156.4" r="3.5" fill="#2563eb"/>
+<circle cx="114.2" cy="150.5" r="3.5" fill="#2563eb"/>
+<circle cx="139.3" cy="150.5" r="3.5" fill="#2563eb"/>
+<circle cx="164.4" cy="144.6" r="3.5" fill="#2563eb"/>
+<circle cx="189.5" cy="130.8" r="3.5" fill="#2563eb"/>
+<circle cx="214.5" cy="122.9" r="3.5" fill="#2563eb"/>
+<circle cx="239.6" cy="121.0" r="3.5" fill="#2563eb"/>
+<circle cx="264.7" cy="115.0" r="3.5" fill="#2563eb"/>
+<circle cx="289.8" cy="113.1" r="3.5" fill="#2563eb"/>
+<circle cx="314.9" cy="113.1" r="3.5" fill="#2563eb"/>
+<circle cx="340.0" cy="109.1" r="3.5" fill="#2563eb"/>
+<circle cx="365.1" cy="99.3" r="3.5" fill="#2563eb"/>
+<circle cx="390.2" cy="93.4" r="3.5" fill="#2563eb"/>
+<circle cx="415.3" cy="85.5" r="3.5" fill="#2563eb"/>
+<circle cx="440.4" cy="81.6" r="3.5" fill="#2563eb"/>
+<circle cx="465.5" cy="79.6" r="3.5" fill="#2563eb"/>
+<circle cx="490.5" cy="79.6" r="3.5" fill="#2563eb"/>
+<circle cx="515.6" cy="73.7" r="3.5" fill="#2563eb"/>
+<circle cx="540.7" cy="65.8" r="3.5" fill="#2563eb"/>
+<circle cx="565.8" cy="63.9" r="3.5" fill="#2563eb"/>
+<circle cx="590.9" cy="61.9" r="3.5" fill="#2563eb"/>
 <circle cx="616.0" cy="56.0" r="3.5" fill="#2563eb"/>
 <text x="64" y="324" font-size="11" fill="#374151">2026-11-19</text>
-<text x="616" y="324" font-size="11" text-anchor="end" fill="#374151">2026-12-10</text>
-<text x="616" y="28" font-size="13" text-anchor="end" fill="#2563eb">123</text>
+<text x="616" y="324" font-size="11" text-anchor="end" fill="#374151">2026-12-11</text>
+<text x="616" y="28" font-size="13" text-anchor="end" fill="#2563eb">126</text>
 </svg>
